@@ -1,0 +1,12 @@
+在 Spring 开发中，记牢这个核心规则：
+
+只要调用的方法头上带有 @Transactional、@Async、@Cacheable 等依赖 Spring AOP 的注解，千万不要在同一个类里用 this 直接调用！
+
+记住这两个场景
+同类普通方法调用（无需代理）：
+
+纯业务逻辑拆分、私有工具方法 (private void helper()) → 直接 this. 调用，完全没有问题。
+
+同类带 Spring 注解的方法（必须代理）：
+
+事务、异步、缓存、权限校验等 → 必须拆到另一个 Service 类中，通过 @Autowired 注入后再调用！

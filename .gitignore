@@ -1,0 +1,39 @@
+H# 编译输出目录
+ target/
+ build/
+
+ # Spring Boot 帮助文档
+ HELP.md
+
+ # 日志文件
+ *.log
+
+ # 操作系统文件
+ .DS_Store
+ Thumbs.db
+
+ ### IntelliJ IDEA ###
+ .idea/
+ *.iml
+ *.iws
+ *.ipr
+ out/
+
+ ### STS / Eclipse ###
+ .apt_generated
+ .classpath
+ .factorypath
+ .project
+ .settings
+ .springBeans
+ .sts4-cache
+
+ ### NetBeans ###
+ /nbproject/private/
+ /nbbuild/
+ /dist/
+ /nbdist/
+ /.nb-gradle/
+
+ ### VS Code ###
+ .vscode/
